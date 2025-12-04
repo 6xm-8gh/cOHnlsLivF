@@ -1,0 +1,16 @@
+```python
+import random
+
+choices = ['A', 'B', 'C', 'D', 'E']
+question_1 = random.choice(choices)
+question_2 = random.choice(choices)
+question_3 = random.choice(choices)
+question_4 = random.choice(choices)
+question_5 = random.choice(choices)
+
+print("Answer for question 1:", question_1)
+print("Answer for question 2:", question_2)
+print("Answer for question 3:", question_3)
+print("Answer for question 4:", question_4)
+print("Answer for question 5:", question_5)
+```
